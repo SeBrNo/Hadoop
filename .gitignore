@@ -1,0 +1,19 @@
+# Credenciales y llaves privadas (NUNCA subir a GitHub)
+*.pem
+credentials.json
+*service-account*.json
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Temporales Spark / Hadoop
+*.crc
+_SUCCESS
+derby.log
+metastore_db/
+spark-warehouse/

@@ -1,0 +1,12 @@
+services:
+  kafka:
+    environment:
+      ADV_HOST: 172.27.1.16
+
+  spark-master:
+    volumes:
+      - ./proyecto_examen:/opt/proyecto_examen
+
+  spark-worker:
+    volumes:
+      - ./proyecto_examen:/opt/proyecto_examen

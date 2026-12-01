@@ -1,0 +1,5 @@
+{"city":"Santiago","total_hours":72,"hours_over_pm25_who":69,"hours_over_pm10_who":1,"hours_over_any_who":69,"who_exceedance_pct":95.83,"risk_level":"Alto","processed_at":"2026-12-01T16:07:16Z"}
+{"city":"Valparaiso","total_hours":72,"hours_over_pm25_who":29,"hours_over_pm10_who":0,"hours_over_any_who":29,"who_exceedance_pct":40.28,"risk_level":"Medio","processed_at":"2026-12-01T16:07:16Z"}
+{"city":"Temuco","total_hours":72,"hours_over_pm25_who":0,"hours_over_pm10_who":0,"hours_over_any_who":0,"who_exceedance_pct":0.0,"risk_level":"Bajo","processed_at":"2026-12-01T16:07:16Z"}
+{"city":"Concepcion","total_hours":72,"hours_over_pm25_who":0,"hours_over_pm10_who":0,"hours_over_any_who":0,"who_exceedance_pct":0.0,"risk_level":"Bajo","processed_at":"2026-12-01T16:07:16Z"}
+{"city":"Antofagasta","total_hours":72,"hours_over_pm25_who":0,"hours_over_pm10_who":0,"hours_over_any_who":0,"who_exceedance_pct":0.0,"risk_level":"Bajo","processed_at":"2026-12-01T16:07:16Z"}
