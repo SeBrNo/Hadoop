@@ -140,3 +140,32 @@ También es posible ejecutar todo el flujo en un solo paso con `./proyecto_exame
 | **Temuco** | 72 | 4.73 | 5.96 | 0.00% | Bajo |
 
 *(Valores verificados de manera consistente entre salida de consola Spark, archivos JSON en Docker, Google Sheets y el dashboard en Looker Studio).*
+
+---
+
+## 8. Gráficos del Dashboard (Looker Studio) e Interpretación
+
+### Gráfico 1 (Barras Horizontales): Promedio de $PM_{2.5}$ y $PM_{10}$ por Ciudad (Indicador 1)
+
+- **Qué muestra:** Compara la concentración promedio (en $\mu g/m^3$) de material particulado fino ($PM_{2.5}$, barra azul) y grueso ($PM_{10}$, barra naranja) en las 5 ciudades.
+- **Interpretación:**
+  - **Santiago** lidera con `22,88 µg/m³` de $PM_{2.5}$ y `25,52 µg/m³` de $PM_{10}$, siendo la única ciudad en estado **Moderado** (supera la guía promedio OMS de $15\ \mu g/m^3$ para $PM_{2.5}$).
+  - **Valparaíso** está en el límite (`14,15` / `17,28`), clasificándose como **Bueno** en promedio, aunque con episodios máximos de hasta `25,4 µg/m³`.
+  - **Antofagasta** (`9,72` / `15,58`), **Concepción** (`5,02` / `6,74`) y **Temuco** (`4,73` / `5,96`) presentan niveles bajos en esta ventana de primavera/diciembre (en invierno Temuco suele subir por calefacción a leña, lo que valida la sensibilidad temporal del monitoreo).
+
+### Gráfico 2 (Torta / Circular): Distribución de Horas sobre Norma OMS (Indicador 2)
+
+- **Qué muestra:** Participación porcentual de cada ciudad sobre el total de horas que excedieron el umbral sanitario OMS ($PM_{2.5} > 15\ \mu g/m^3$ o $PM_{10} > 45\ \mu g/m^3$).
+- **Interpretación:**
+  - Solo aparecen **Santiago** (`70,4%`) y **Valparaíso** (`29,6%`) porque Antofagasta, Concepción y Temuco registraron `0` horas sobre la norma OMS (`0%` de excedencia, riesgo **Bajo**).
+  - En detalle: Santiago acumuló 69 de 72 horas sobre norma (`95,83%` de su tiempo, riesgo **Alto**) y Valparaíso 29 de 72 horas (`40,28%`, riesgo **Medio**).
+  - **Conclusión clave:** El riesgo de exposición crónica en la ventana analizada se concentra exclusivamente en la zona centro.
+
+### Gráfico 3 (Líneas): Evolución del Ratio $PM_{2.5}/PM_{10}$ por Bloque Horario (Indicador 3)
+
+- **Qué muestra:** La relación promedio $PM_{2.5}/PM_{10}$ (entre `0` y `1`) en tres franjas horarias: `Mañana (06-11)`, `Tarde (12-18)` y `Noche (19-05)`.
+- **Qué significa el ratio:** Indica qué porcentaje del material particulado total corresponde a partículas finas (asociadas a combustión vehicular/industrial y aerosoles secundarios) frente a polvo grueso en suspensión. Valores $\ge 0,60$ señalan predominancia de combustión fina.
+- **Interpretación:**
+  - **Santiago** presenta los ratios más altos (`0,89` mañana → pico `0,95` en la tarde → `0,87` noche), confirmando fuerte predominancia de emisiones finas urbanas y formación secundaria vespertina.
+  - **Valparaíso** (`0,87` / `0,83` / `0,81`), **Temuco** (`0,81` / `0,80` / `0,79`) y **Concepción** (`0,80` / `0,72` / `0,75`) mantienen ratios altos con leve descenso en la tarde por mayor ventilación/dispersión.
+  - **Antofagasta** muestra el ratio más bajo de las cinco ciudades (`0,64` / `0,61` / `0,63`): al ser una ciudad costera y desértica del norte, tiene mayor proporción relativa de polvo grueso mineral ($PM_{10}$) respecto a $PM_{2.5}$.
